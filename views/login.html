@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SipandTalk Login</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        180deg,
+        #050816,
+        #101b3a
+    );
+
+    font-family:Arial,sans-serif;
+}
+
+.login-card{
+
+    width:450px;
+
+    background:#0d1225;
+
+    border-radius:30px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:
+    0 0 40px rgba(0,0,0,.5);
+}
+
+.logo{
+
+    font-size:48px;
+
+    font-weight:bold;
+
+    margin-bottom:10px;
+
+    background:linear-gradient(
+        90deg,
+        #ff2d95,
+        #7c4dff,
+        #00d4ff
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.subtitle{
+
+    color:#94a3b8;
+
+    margin-bottom:35px;
+}
+
+input{
+
+    width:100%;
+
+    padding:18px;
+
+    margin-bottom:20px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#1b2742;
+
+    color:white;
+
+    font-size:18px;
+}
+
+input:focus{
+
+    outline:none;
+
+    border:2px solid #7c4dff;
+}
+
+button{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    color:white;
+
+    background:linear-gradient(
+        90deg,
+        #ff2d95,
+        #7c4dff,
+        #00d4ff
+    );
+}
+
+button:hover{
+
+    transform:scale(1.02);
+}
+
+.lock{
+
+    font-size:60px;
+
+    margin-bottom:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="login-card">
+
+<div class="lock">
+🔒
+</div>
+
+<div class="logo">
+☕ SipandTalk
+</div>
+
+<div class="subtitle">
+Admin Login
+</div>
+
+<form action="/login" method="POST">
+
+<input
+type="text"
+name="username"
+placeholder="Username"
+required
+>
+
+<input
+type="password"
+name="password"
+placeholder="Password"
+required
+>
+
+<button type="submit">
+Login
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

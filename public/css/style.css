@@ -1,0 +1,138 @@
+body{
+    margin:0;
+    padding:0;
+    background:#050816;
+    font-family:Arial, sans-serif;
+    color:white;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+    text-align:center;
+}
+
+.logo{
+    font-size:60px;
+    font-weight:bold;
+    margin-bottom:10px;
+    background:linear-gradient(
+        90deg,
+        #ff2d95,
+        #ff7b00
+    );
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.subtitle{
+    display:inline-block;
+    padding:12px 35px;
+    border-radius:30px;
+    font-weight:bold;
+    font-size:22px;
+    background:linear-gradient(
+        90deg,
+        #ff2d95,
+        #7c4dff,
+        #00d4ff
+    );
+}
+
+.main-card{
+    margin-top:40px;
+    border-radius:35px;
+    overflow:hidden;
+    background:#0d1225;
+    box-shadow:0 0 40px rgba(0,0,0,.6);
+}
+
+.card-header{
+    padding:30px;
+    font-size:40px;
+    font-weight:bold;
+
+    background:linear-gradient(
+        90deg,
+        #ff2d95,
+        #ff0066,
+        #7c4dff
+    );
+}
+
+textarea{
+    width:90%;
+    height:250px;
+    margin:30px auto;
+    display:block;
+
+    background:#091126;
+    border:2px solid #ff2d95;
+    border-radius:25px;
+
+    color:white;
+    font-size:28px;
+
+    padding:25px;
+    resize:none;
+}
+
+textarea:focus{
+    outline:none;
+}
+
+.upload-box{
+    width:90%;
+    margin:auto;
+    padding:30px;
+    border-radius:20px;
+    border:2px dashed #7c4dff;
+}
+
+.upload-title{
+    font-size:28px;
+}
+
+.upload-sub{
+    color:#9ca3af;
+    margin-top:10px;
+}
+
+input[type=file]{
+    margin-top:20px;
+    color:white;
+}
+
+button{
+    width:80%;
+    margin:35px auto;
+    display:block;
+
+    padding:25px;
+    border:none;
+
+    border-radius:60px;
+
+    font-size:32px;
+    font-weight:bold;
+
+    color:white;
+    cursor:pointer;
+
+    background:linear-gradient(
+        90deg,
+        #ff2d95,
+        #7c4dff,
+        #00d4ff
+    );
+}
+
+button:hover{
+    transform:scale(1.02);
+}
+
+#result{
+    font-size:22px;
+    margin-bottom:20px;
+}

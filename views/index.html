@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SipAndTalk AnonymousTea</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        ☕ SipAndTalk
+    </div>
+
+    <div class="subtitle">
+        ANONYMOUS TEA
+    </div>
+
+    <div class="main-card">
+
+        <div class="card-header">
+            💬 Spill the tea...
+        </div>
+
+        <textarea
+            id="tea"
+            placeholder="Type your anonymous tea here..."
+        ></textarea>
+
+        <div class="upload-box">
+
+            <div class="upload-title">
+                📸 Add screenshot / evidence
+            </div>
+
+            <div class="upload-sub">
+                Upload image (optional)
+            </div>
+
+            <input
+                type="file"
+                id="image"
+                accept="image/*"
+            >
+
+        </div>
+
+        <button onclick="submitTea()">
+            Submit Tea 🚀
+        </button>
+
+        <p id="result"></p>
+
+    </div>
+
+</div>
+
+<script src="/js/main.js"></script>
+
+</body>
+</html>
